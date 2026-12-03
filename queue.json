@@ -1,0 +1,231 @@
+{
+ "canal": "Lo Pensé En La Ducha",
+ "nota": "Cola de publicaciones. 'programada' = fecha (AAAA-MM-DD) en la que quedó programada en Buffer.",
+ "dia1_programado": "2026-12-03",
+ "items": [
+  {
+   "dia": 2,
+   "hora": "0700",
+   "archivo": "img/dia2_0700.png",
+   "texto": "Tu mejor versión sigue cargando. ⏳ No refresques la página.\n\n#LoPenséEnLaDucha #BuenosDias #Reflexiones #HumorColombiano",
+   "alt": "Imagen con el texto: Tu mejor versión todavía está en proceso de carga.",
+   "programada": null
+  },
+  {
+   "dia": 2,
+   "hora": "1230",
+   "archivo": "img/dia2_1230.png",
+   "texto": "No es pereza, es ahorro de energía para emergencias. 🔋 ¿Quién más está en modo ahorro?\n\n#LoPenséEnLaDucha #ModoAhorro #Reflexiones #HumorColombiano",
+   "alt": "Imagen con el texto: No es pereza. Es ahorro de energía para emergencias que nunca llegan.",
+   "programada": null
+  },
+  {
+   "dia": 2,
+   "hora": "1830",
+   "archivo": "img/dia2_1830.png",
+   "texto": "«Quedo atento» significa «ojalá respondas hoy». 📩 ¿Cuál es tu frase laboral favorita de traducir?\n\n#LoPenséEnLaDucha #VidaDeOficina #Reflexiones #HumorColombiano",
+   "alt": "Imagen con el texto: “Quedo atento” es la forma profesional de decir “ojalá respondas hoy”.",
+   "programada": null
+  },
+  {
+   "dia": 2,
+   "hora": "2130",
+   "archivo": "img/dia2_2130.png",
+   "texto": "Hoy el logro fue sobrevivir. 🏅 Cuéntanos qué te tocó aguantar.\n\n#LoPenséEnLaDucha #Reflexiones #Resiliencia #HumorColombiano",
+   "alt": "Imagen con el texto: A veces el mayor logro del día es haber sobrevivido al día.",
+   "programada": null
+  },
+  {
+   "dia": 3,
+   "hora": "0700",
+   "archivo": "img/dia3_0700.png",
+   "texto": "El café no resuelve tus problemas, pero ayuda a ignorarlos con dignidad. ☕ ¿Cuántos llevas?\n\n#LoPenséEnLaDucha #Cafe #Reflexiones #HumorColombiano",
+   "alt": "Imagen con el texto: El café no resuelve tus problemas. Pero te da fuerzas para ignorarlos con dignidad.",
+   "programada": null
+  },
+  {
+   "dia": 3,
+   "hora": "1230",
+   "archivo": "img/dia3_1230.png",
+   "texto": "«Ya casi llego», dicho desde la cama. 🛏️ Confiesa: ¿cuándo fue la última vez?\n\n#LoPenséEnLaDucha #YaCasiLlego #Reflexiones #HumorColombiano",
+   "alt": "Imagen con el texto: Dijiste “ya casi llego” desde tu cama.",
+   "programada": null
+  },
+  {
+   "dia": 3,
+   "hora": "1830",
+   "archivo": "img/dia3_1830.png",
+   "texto": "Tu valor no depende de cuántas pestañas tengas abiertas. 🖥️ ¿Cuántas tienes ahorita? Sin mentir.\n\n#LoPenséEnLaDucha #VidaDeOficina #Reflexiones #HumorColombiano",
+   "alt": "Imagen con el texto: Tu valor no depende de cuántas pestañas tienes abiertas.",
+   "programada": null
+  },
+  {
+   "dia": 3,
+   "hora": "2130",
+   "archivo": "img/dia3_2130.png",
+   "texto": "Tu cerebro a las 11 p. m.: «¿y si recordamos lo de 2017?» 🫠 ¿Cuál es tu recuerdo vergonzoso favorito?\n\n#LoPenséEnLaDucha #Reflexiones #Recuerdos #HumorColombiano",
+   "alt": "Imagen con el texto: Tu cerebro a las 11 p. m.: “¿Y si recordamos lo de 2017?”",
+   "programada": null
+  },
+  {
+   "dia": 4,
+   "hora": "0700",
+   "archivo": "img/dia4_0700.png",
+   "texto": "Empezar tarde es mejor que seguir pensando en empezar. 📆 ¿Qué vas a empezar hoy y no el lunes?\n\n#LoPenséEnLaDucha #BuenosDias #Reflexiones #HumorColombiano",
+   "alt": "Imagen con el texto: Empezar tarde es mejor que seguir pensando en empezar.",
+   "programada": null
+  },
+  {
+   "dia": 4,
+   "hora": "1230",
+   "archivo": "img/dia4_1230.png",
+   "texto": "La dieta empieza el lunes. Los lunes ya lo saben. 🍩 ¿Qué te vas a comer antes de que llegue?\n\n#LoPenséEnLaDucha #DietaDelLunes #Reflexiones #HumorColombiano",
+   "alt": "Imagen con el texto: La dieta empieza el lunes. Los lunes ya lo saben y se esconden.",
+   "programada": null
+  },
+  {
+   "dia": 4,
+   "hora": "1830",
+   "archivo": "img/dia4_1830.png",
+   "texto": "Tu espalda también es compañera de trabajo. 🪑 Siéntate bien y toma agua.\n\n#LoPenséEnLaDucha #VidaDeOficina #Reflexiones #HumorColombiano",
+   "alt": "Imagen con el texto: Trabajar duro está bien. Pero tu espalda también cuenta como compañera de trabajo.",
+   "programada": null
+  },
+  {
+   "dia": 4,
+   "hora": "2130",
+   "archivo": "img/dia4_2130.png",
+   "texto": "Ni el buscador sabe qué hacer con tu vida, tranquilo. 🔎 ¿Qué querías ser de grande?\n\n#LoPenséEnLaDucha #Reflexiones #CrisisExistencial #HumorColombiano",
+   "alt": "Imagen con el texto: No tienes que tener todo resuelto. Ni el buscador sabe qué hacer con tu vida.",
+   "programada": null
+  },
+  {
+   "dia": 5,
+   "hora": "0700",
+   "archivo": "img/dia5_0700.png",
+   "texto": "Levantarse temprano es un acto de fe. ⏰ ¿A qué hora sonó tu primera alarma hoy?\n\n#LoPenséEnLaDucha #BuenosDias #Reflexiones #HumorColombiano",
+   "alt": "Imagen con el texto: Levantarse temprano es un acto de fe en que hoy será mejor que ayer.",
+   "programada": null
+  },
+  {
+   "dia": 5,
+   "hora": "1230",
+   "archivo": "img/dia5_1230.png",
+   "texto": "Plan de ahorro infalible: no mirar el saldo. 💸 ¿Quién más lo practica?\n\n#LoPenséEnLaDucha #Ahorro #Reflexiones #HumorColombiano",
+   "alt": "Imagen con el texto: Mi plan de ahorro: no mirar el saldo.",
+   "programada": null
+  },
+  {
+   "dia": 5,
+   "hora": "1830",
+   "archivo": "img/dia5_1830.png",
+   "texto": "El trancón: el único lugar donde piensas en tu vida con el carro de adelante como testigo. 🚗 ¿Cuánto te demoraste hoy?\n\n#LoPenséEnLaDucha #Trancon #Reflexiones #HumorColombiano",
+   "alt": "Imagen con el texto: El trancón también es tiempo para pensar. Casi siempre en lo mismo.",
+   "programada": null
+  },
+  {
+   "dia": 5,
+   "hora": "2130",
+   "archivo": "img/dia5_2130.png",
+   "texto": "Dormir temprano: cero riesgo y buen rendimiento. 😴 Hoy sí, ¿verdad?\n\n#LoPenséEnLaDucha #Reflexiones #Dormir #HumorColombiano",
+   "alt": "Imagen con el texto: Dormir temprano es la mejor inversión: cero riesgo y buen rendimiento.",
+   "programada": null
+  },
+  {
+   "dia": 6,
+   "hora": "0700",
+   "archivo": "img/dia6_0700.png",
+   "texto": "Respira: nadie sabe lo que está haciendo. 🔥 Algunos lo disimulan mejor.\n\n#LoPenséEnLaDucha #BuenosDias #Reflexiones #HumorColombiano",
+   "alt": "Imagen con el texto: Respira. Nadie sabe lo que está haciendo. Algunos solo lo disimulan mejor.",
+   "programada": null
+  },
+  {
+   "dia": 6,
+   "hora": "1230",
+   "archivo": "img/dia6_1230.png",
+   "texto": "Dejar todo para última hora también es una forma de constancia. ⏰ ¿Qué estás dejando para las 11:59?\n\n#LoPenséEnLaDucha #UltimaHora #Reflexiones #HumorColombiano",
+   "alt": "Imagen con el texto: Dejar todo para última hora, al menos es una forma de ser constante.",
+   "programada": null
+  },
+  {
+   "dia": 6,
+   "hora": "1830",
+   "archivo": "img/dia6_1830.png",
+   "texto": "Salir del trabajo y no contestar el chat: deporte extremo. 📱 ¿Cuántos mensajes tienes sin leer?\n\n#LoPenséEnLaDucha #VidaDeOficina #Reflexiones #HumorColombiano",
+   "alt": "Imagen con el texto: Salir del trabajo y no contestar el chat es un deporte extremo.",
+   "programada": null
+  },
+  {
+   "dia": 6,
+   "hora": "2130",
+   "archivo": "img/dia6_2130.png",
+   "texto": "Cierra el día con una pregunta: ¿qué fue lo bueno de hoy? Aunque sea el almuerzo. 🍽️ Cuéntalo abajo.\n\n#LoPenséEnLaDucha #Gratitud #Reflexiones #HumorColombiano",
+   "alt": "Imagen con el texto: Termina el día con una pregunta: ¿qué fue lo bueno de hoy? Aunque sea el almuerzo.",
+   "programada": null
+  },
+  {
+   "dia": 7,
+   "hora": "0700",
+   "archivo": "img/dia7_0700.png",
+   "texto": "Tu celular se carga sin culpa. Tú también puedes. 🔋 ¿Cuándo fue la última vez que descansaste de verdad?\n\n#LoPenséEnLaDucha #Reflexiones #Descanso #HumorColombiano",
+   "alt": "Imagen con el texto: Descansar no es perder el tiempo.",
+   "programada": null
+  },
+  {
+   "dia": 7,
+   "hora": "1230",
+   "archivo": "img/dia7_1230.png",
+   "texto": "El «ahorita» ya tiene hasta dirección. 🏠 Etiqueta a alguien que vive ahí.\n\n#LoPenséEnLaDucha #Reflexiones #Ahorita #HumorColombiano",
+   "alt": "Imagen con el texto: No es que no tengas tiempo.",
+   "programada": null
+  },
+  {
+   "dia": 7,
+   "hora": "1830",
+   "archivo": "img/dia7_1830.png",
+   "texto": "Hay paz en el «visto». 😌 ¿Tú respondes al instante o dejas madurar el mensaje?\n\n#LoPenséEnLaDucha #Reflexiones #WhatsApp #HumorColombiano",
+   "alt": "Imagen con el texto: La paz mental empieza donde termina el visto de WhatsApp.",
+   "programada": null
+  },
+  {
+   "dia": 7,
+   "hora": "2130",
+   "archivo": "img/dia7_2130.png",
+   "texto": "A las 3 a. m. el cerebro tiene las mejores ideas… y las peores decisiones. 🌙 ¿Cuál fue la tuya?\n\n#LoPenséEnLaDucha #Reflexiones #Insomnio #HumorColombiano",
+   "alt": "Imagen con el texto: Eres la única persona que lee tus pensamientos de las 3 a. m.",
+   "programada": null
+  },
+  {
+   "dia": 8,
+   "hora": "0700",
+   "archivo": "img/dia8_0700.png",
+   "texto": "Decir que no también es una respuesta completa. ✋ ¿Cuál fue tu último «no» sin explicaciones?\n\n#LoPenséEnLaDucha #Reflexiones #LimitesSanos #HumorColombiano",
+   "alt": "Imagen con el texto: Aprendiste a decir no.",
+   "programada": null
+  },
+  {
+   "dia": 8,
+   "hora": "1230",
+   "archivo": "img/dia8_1230.png",
+   "texto": "«Solo un video más», dicho por todos y cumplido por nadie. 😴 ¿A qué hora te dormiste anoche?\n\n#LoPenséEnLaDucha #Reflexiones #Desvelo #HumorColombiano",
+   "alt": "Imagen con el texto: El problema no es madrugar. Es dormirse tarde por un video más.",
+   "programada": null
+  },
+  {
+   "dia": 8,
+   "hora": "1830",
+   "archivo": "img/dia8_1830.png",
+   "texto": "No compares tu capítulo 3 con el 20 de nadie. 📖 Etiqueta a quien necesita leer esto.\n\n#LoPenséEnLaDucha #Reflexiones #Comparaciones #HumorColombiano",
+   "alt": "Imagen con el texto: Comparar tu capítulo 3 con el 20 de otro no es motivación.",
+   "programada": null
+  },
+  {
+   "dia": 8,
+   "hora": "2130",
+   "archivo": "img/dia8_2130.png",
+   "texto": "Lo que no te mató te dejó material para la sobremesa. ☕ Cuenta tu mejor anécdota en los comentarios.\n\n#LoPenséEnLaDucha #Reflexiones #Anecdotas #HumorColombiano",
+   "alt": "Imagen con el texto: Lo que no te mató te dejó una buena anécdota para la sobremesa.",
+   "programada": null
+  }
+ ]
+}
