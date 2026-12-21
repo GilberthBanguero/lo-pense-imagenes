@@ -553,7 +553,7 @@
       "archivo": "img/dia19_0700.png",
       "texto": "Nadie arma la vida solito. 🤗 ¿A quién le puedes pedir una mano hoy?\n\n#LoPenséEnLaDucha #Reflexiones #PedirAyuda #HumorColombiano",
       "alt": "Imagen con el texto: Pedir ayuda no te quita puntos. Hasta el mueble más sencillo viene con instrucciones.",
-      "programada": null
+      "programada": "2026-12-21"
     },
     {
       "dia": 19,
@@ -561,7 +561,7 @@
       "archivo": "img/dia19_1230.png",
       "texto": "Las camisas blancas atraen la salsa. 🍅 ¿Cuál ha sido tu peor mancha?\n\n#LoPenséEnLaDucha #Manchas #HoraDelAlmuerzo #HumorColombiano",
       "alt": "Imagen con el texto: Serviste la salsa con muchísimo cuidado. La camisa blanca igual se enteró.",
-      "programada": null
+      "programada": "2026-12-21"
     },
     {
       "dia": 19,
@@ -569,7 +569,7 @@
       "archivo": "img/dia19_1830.png",
       "texto": "El piloto automático a toda marcha. 🤖 ¿Qué respuesta se te ha salido sin pensar?\n\n#LoPenséEnLaDucha #Rutina #Saludos #HumorColombiano",
       "alt": "Imagen con el texto: Respondiste “todo bien” en automático. Y solo te habían dicho “buenas”.",
-      "programada": null
+      "programada": "2026-12-21"
     },
     {
       "dia": 19,
@@ -577,7 +577,7 @@
       "archivo": "img/dia19_2130.png",
       "texto": "Quizá esta también se extrañe. 📷 ¿A qué época volverías un ratico?\n\n#LoPenséEnLaDucha #Reflexiones #Nostalgia #HumorColombiano",
       "alt": "Imagen con el texto: Extrañas épocas que en su momento solo querías que pasaran rápido.",
-      "programada": null
+      "programada": "2026-12-21"
     },
     {
       "dia": 20,
@@ -609,6 +609,198 @@
       "archivo": "img/dia20_2130.png",
       "texto": "La adultez llegó sin avisar. 🍳 ¿Qué compra te emocionó más de lo normal?\n\n#LoPenséEnLaDucha #Reflexiones #Adultez #HumorColombiano",
       "alt": "Imagen con el texto: Uno cambia sin darse cuenta. Hasta que un día te emociona estrenar una olla.",
+      "programada": null
+    },
+    {
+      "dia": 21,
+      "hora": "0700",
+      "archivo": "img/dia21_0700.png",
+      "texto": "Cada quien a su paso. 🐢 ¿En qué vas despacio pero firme?\n\n#LoPenséEnLaDucha #BuenosDias #ATuRitmo #HumorColombiano",
+      "alt": "Imagen con el texto: Tu ritmo también cuenta. La tortuga llega. Y llega sin haberse estresado.",
+      "programada": null
+    },
+    {
+      "dia": 21,
+      "hora": "1230",
+      "archivo": "img/dia21_1230.png",
+      "texto": "La lista era de adorno. 🛒 ¿Qué se te olvida siempre?\n\n#LoPenséEnLaDucha #Mercado #Despiste #HumorColombiano",
+      "alt": "Imagen con el texto: Ibas al supermercado por una sola cosa. Saliste con once, y esa una se te quedó.",
+      "programada": null
+    },
+    {
+      "dia": 21,
+      "hora": "1830",
+      "archivo": "img/dia21_1830.png",
+      "texto": "Enero va a estar ocupadísimo. 📅 ¿Qué dejaste para el otro año?\n\n#LoPenséEnLaDucha #VidaDeOficina #Diciembre #HumorColombiano",
+      "alt": "Imagen con el texto: “Eso lo miramos el otro año.” La frase más productiva de diciembre.",
+      "programada": null
+    },
+    {
+      "dia": 21,
+      "hora": "2130",
+      "archivo": "img/dia21_2130.png",
+      "texto": "Ojalá tengas varias cerquita. 🏡 ¿Quién es esa persona para ti?\n\n#LoPenséEnLaDucha #Reflexiones #Amistad #HumorColombiano",
+      "alt": "Imagen con el texto: Hay personas que se sienten como casa. Con ellas no hace falta ni arreglarse.",
+      "programada": null
+    },
+    {
+      "dia": 22,
+      "hora": "0700",
+      "archivo": "img/dia22_0700.png",
+      "texto": "Un tinto y buena charla también se regalan. ☕ ¿A quién le vas a regalar tiempo hoy?\n\n#LoPenséEnLaDucha #Reflexiones #Nochebuena #HumorColombiano",
+      "alt": "Imagen con el texto: Hoy el mejor regalo puede ser un rato. Sin envoltura, sin fila y sin cuotas.",
+      "programada": null
+    },
+    {
+      "dia": 22,
+      "hora": "1230",
+      "archivo": "img/dia22_1230.png",
+      "texto": "Ahí se acaban los buenos modales. 🍮 ¿En tu casa quién se queda con la última?\n\n#LoPenséEnLaDucha #Natilla #Diciembre #HumorColombiano",
+      "alt": "Imagen con el texto: La natilla se comparte en familia. La última porción ya es otra historia.",
+      "programada": null
+    },
+    {
+      "dia": 22,
+      "hora": "1830",
+      "archivo": "img/dia22_1830.png",
+      "texto": "La otra mitad está de vacaciones. 💡 ¿En tu casa quién desenreda las luces?\n\n#LoPenséEnLaDucha #Navidad #LasLuces #HumorColombiano",
+      "alt": "Imagen con el texto: Pusiste las luces de Navidad con orgullo. Y solo prendió la mitad.",
+      "programada": null
+    },
+    {
+      "dia": 22,
+      "hora": "2130",
+      "archivo": "img/dia22_2130.png",
+      "texto": "Y aun así nos reímos igual. ✨ ¿Cuál es el cuento que nunca falta en tu familia?\n\n#LoPenséEnLaDucha #Reflexiones #Familia #HumorColombiano",
+      "alt": "Imagen con el texto: Lo mejor de la cena no estaba en el plato. Eran los cuentos que todos ya se saben.",
+      "programada": null
+    },
+    {
+      "dia": 23,
+      "hora": "0700",
+      "archivo": "img/dia23_0700.png",
+      "texto": "Feliz Navidad, sin afanes. 🎄 ¿Qué se está recalentando en tu casa?\n\n#LoPenséEnLaDucha #BuenosDias #Recalentado #HumorColombiano",
+      "alt": "Imagen con el texto: Hoy se vale no tener plan. El recalentado ya resolvió lo más importante.",
+      "programada": null
+    },
+    {
+      "dia": 23,
+      "hora": "1230",
+      "archivo": "img/dia23_1230.png",
+      "texto": "Técnicamente cumpliste. 🍽️ ¿Cuántas veces repetiste?\n\n#LoPenséEnLaDucha #Recalentado #Diciembre #HumorColombiano",
+      "alt": "Imagen con el texto: Prometiste no repetir en la cena. Pero el recalentado no cuenta: es otra comida.",
+      "programada": null
+    },
+    {
+      "dia": 23,
+      "hora": "1830",
+      "archivo": "img/dia23_1830.png",
+      "texto": "Las pruebas no mienten. 🔍 ¿Cuántos buñuelos llevas hoy?\n\n#LoPenséEnLaDucha #Buñuelos #Diciembre #HumorColombiano",
+      "alt": "Imagen con el texto: Nadie sabe quién se comió el último buñuelo. Pero tienes azúcar en la camisa.",
+      "programada": null
+    },
+    {
+      "dia": 23,
+      "hora": "2130",
+      "archivo": "img/dia23_2130.png",
+      "texto": "Cómo cambian las ilusiones. 🧽 ¿Qué regalo te haría feliz ahora?\n\n#LoPenséEnLaDucha #Reflexiones #Adultez #HumorColombiano",
+      "alt": "Imagen con el texto: De niño el mejor regalo era un juguete. Hoy es que otra persona lave la loza.",
+      "programada": null
+    },
+    {
+      "dia": 24,
+      "hora": "0700",
+      "archivo": "img/dia24_0700.png",
+      "texto": "Dos palabras y queda hecho. 💌 ¿A quién le quieres dar las gracias hoy?\n\n#LoPenséEnLaDucha #BuenosDias #Gratitud #HumorColombiano",
+      "alt": "Imagen con el texto: No guardes las gracias para después. Un mensaje corto le puede alegrar el día a alguien.",
+      "programada": null
+    },
+    {
+      "dia": 24,
+      "hora": "1230",
+      "archivo": "img/dia24_1230.png",
+      "texto": "Lo que vale es la intención. 🎁 ¿Tú envuelves o compras bolsa de regalo?\n\n#LoPenséEnLaDucha #Regalos #Diciembre #HumorColombiano",
+      "alt": "Imagen con el texto: Envolviste el regalo con toda la paciencia. Quedó como tamal con moño.",
+      "programada": null
+    },
+    {
+      "dia": 24,
+      "hora": "1830",
+      "archivo": "img/dia24_1830.png",
+      "texto": "Fue bonito mientras duró. 🧹 ¿Limpias antes o después de que se van?\n\n#LoPenséEnLaDucha #Rutina #LaVisita #HumorColombiano",
+      "alt": "Imagen con el texto: La casa quedó impecable para la visita. Duró así hasta que llegó la visita.",
+      "programada": null
+    },
+    {
+      "dia": 24,
+      "hora": "2130",
+      "archivo": "img/dia24_2130.png",
+      "texto": "Movidas pero felices. 📸 ¿Cuál es tu foto favorita que salió mal?\n\n#LoPenséEnLaDucha #Reflexiones #Recuerdos #HumorColombiano",
+      "alt": "Imagen con el texto: Las fotos borrosas también valen. Casi siempre son de cuando nadie estaba posando.",
+      "programada": null
+    },
+    {
+      "dia": 25,
+      "hora": "0700",
+      "archivo": "img/dia25_0700.png",
+      "texto": "Primero respirar, después mirar el celular. 🌤️ ¿Qué es lo primero que haces al despertar?\n\n#LoPenséEnLaDucha #BuenosDias #Calma #HumorColombiano",
+      "alt": "Imagen con el texto: Abre la ventana antes que las noticias. El aire fresco no trae notificaciones.",
+      "programada": null
+    },
+    {
+      "dia": 25,
+      "hora": "1230",
+      "archivo": "img/dia25_1230.png",
+      "texto": "Con las tijeras hace equipo. ✂️ ¿Qué cosa se te esconde en la casa?\n\n#LoPenséEnLaDucha #CosasDeCasa #Despiste #HumorColombiano",
+      "alt": "Imagen con el texto: La cinta pegante sabe esconderse. Aparece justo después de que compras otra.",
+      "programada": null
+    },
+    {
+      "dia": 25,
+      "hora": "1830",
+      "archivo": "img/dia25_1830.png",
+      "texto": "Ese reloj corre con trampa. ⏰ ¿Qué alcanzaste a hacer hoy?\n\n#LoPenséEnLaDucha #Rutina #Domingo #HumorColombiano",
+      "alt": "Imagen con el texto: El domingo dura un ratico. Parpadeas a las dos y ya es lunes.",
+      "programada": null
+    },
+    {
+      "dia": 25,
+      "hora": "2130",
+      "archivo": "img/dia25_2130.png",
+      "texto": "Él espera muy tranquilo. 🌙 ¿Qué pendiente vas a dejar para mañana?\n\n#LoPenséEnLaDucha #Reflexiones #Descanso #HumorColombiano",
+      "alt": "Imagen con el texto: Ese pendiente no se va a ir esta noche. Tú sí puedes irte a dormir.",
+      "programada": null
+    },
+    {
+      "dia": 26,
+      "hora": "0700",
+      "archivo": "img/dia26_0700.png",
+      "texto": "Cada tropiezo deja su pista. 🧭 ¿Qué error te enseñó algo bueno?\n\n#LoPenséEnLaDucha #Reflexiones #Aprendiendo #HumorColombiano",
+      "alt": "Imagen con el texto: Equivocarse también es avanzar. Por lo menos ya sabes por dónde no es.",
+      "programada": null
+    },
+    {
+      "dia": 26,
+      "hora": "1230",
+      "archivo": "img/dia26_1230.png",
+      "texto": "Hoy nadie se salva. 😄 ¿Cuál es la mejor inocentada que te han hecho?\n\n#LoPenséEnLaDucha #DiaDeLosInocentes #Inocentada #HumorColombiano",
+      "alt": "Imagen con el texto: Día de inocentes: desconfía de todo. Sobre todo del que dice que hoy sí te paga.",
+      "programada": null
+    },
+    {
+      "dia": 26,
+      "hora": "1830",
+      "archivo": "img/dia26_1830.png",
+      "texto": "El diminutivo es una trampa. 🖥️ ¿Cuál fue tu último «cambiecito»?\n\n#LoPenséEnLaDucha #VidaDeOficina #Cambios #HumorColombiano",
+      "alt": "Imagen con el texto: “Es un cambio pequeñito.” Y hubo que hacer todo otra vez.",
+      "programada": null
+    },
+    {
+      "dia": 26,
+      "hora": "2130",
+      "archivo": "img/dia26_2130.png",
+      "texto": "No fue perfecto, pero fue. 👏 ¿Qué te aplaudes de este año?\n\n#LoPenséEnLaDucha #Reflexiones #FinDeAño #HumorColombiano",
+      "alt": "Imagen con el texto: Llegaste hasta aquí con todo y enredos. Eso también merece un aplauso.",
       "programada": null
     }
   ]
