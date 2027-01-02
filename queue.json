@@ -937,7 +937,7 @@
       "archivo": "img/dia31_0700.png",
       "texto": "Con la primera ya es bastante. ✅ ¿Cuál es esa primera cosa hoy?\n\n#LoPenséEnLaDucha #BuenosDias #UnaCosaALaVez #HumorColombiano",
       "alt": "Imagen con el texto: Hoy toca una cosa a la vez. Las demás esperan su turno.",
-      "programada": null
+      "programada": "2027-01-02"
     },
     {
       "dia": 31,
@@ -945,7 +945,7 @@
       "archivo": "img/dia31_1230.png",
       "texto": "La olla ya es de la familia. 🍲 ¿Qué cosa de la cocina dejas para mañana?\n\n#LoPenséEnLaDucha #CosasDeCasa #Cocina #HumorColombiano",
       "alt": "Imagen con el texto: Dijiste que la olla la lavabas mañana. Ya tiene permiso de residente.",
-      "programada": null
+      "programada": "2027-01-02"
     },
     {
       "dia": 31,
@@ -953,7 +953,7 @@
       "archivo": "img/dia31_1830.png",
       "texto": "Quedó divino, pero sin trabajo hecho. 🗂️ ¿Qué haces antes de empezar a trabajar?\n\n#LoPenséEnLaDucha #VidaDeOficina #Escritorio #HumorColombiano",
       "alt": "Imagen con el texto: Ordenaste el escritorio para trabajar mejor. Pasó una hora y el trabajo sigue en blanco.",
-      "programada": null
+      "programada": "2027-01-02"
     },
     {
       "dia": 31,
@@ -961,7 +961,7 @@
       "archivo": "img/dia31_2130.png",
       "texto": "Llueva o no llueva, la casa abraza. 🏠 ¿Cuál es tu plan perfecto en casa?\n\n#LoPenséEnLaDucha #Reflexiones #Descanso #HumorColombiano",
       "alt": "Imagen con el texto: A veces el mejor plan es quedarse en casa. Nadie te quita el mérito de descansar.",
-      "programada": null
+      "programada": "2027-01-02"
     },
     {
       "dia": 32,
@@ -993,6 +993,198 @@
       "archivo": "img/dia32_2130.png",
       "texto": "Hay gestos que dicen más que mil palabras. 💛 ¿Quién te cuida sin decir nada?\n\n#LoPenséEnLaDucha #Reflexiones #Cariño #HumorColombiano",
       "alt": "Imagen con el texto: No todo lo importante hace ruido. El cariño casi siempre llega bajito.",
+      "programada": null
+    },
+    {
+      "dia": 33,
+      "hora": "0700",
+      "archivo": "img/dia33_0700.png",
+      "texto": "Con pasitos también se llega. 👟 ¿Cuántos minutos caminas hoy?\n\n#LoPenséEnLaDucha #BuenosDias #Caminata #HumorColombiano",
+      "alt": "Imagen con el texto: Salir a caminar diez minutos ya es un plan. No necesitas maratón. Necesitas zapatos.",
+      "programada": null
+    },
+    {
+      "dia": 33,
+      "hora": "1230",
+      "archivo": "img/dia33_1230.png",
+      "texto": "Hasta el arroz hace fila. 🍚 ¿Cuánto esperas para calentar tu almuerzo?\n\n#LoPenséEnLaDucha #HoraDelAlmuerzo #Oficina #HumorColombiano",
+      "alt": "Imagen con el texto: El microondas tiene fila a las doce y media. Tu almuerzo espera su turno con cara de pobrecito.",
+      "programada": null
+    },
+    {
+      "dia": 33,
+      "hora": "1830",
+      "archivo": "img/dia33_1830.png",
+      "texto": "Nos pasa a todos, sin falta. 📎 ¿Cuántas veces has olvidado el adjunto?\n\n#LoPenséEnLaDucha #VidaDeOficina #Correo #HumorColombiano",
+      "alt": "Imagen con el texto: Escribiste: “adjunto el archivo”. Y enviaste el correo sin archivo.",
+      "programada": null
+    },
+    {
+      "dia": 33,
+      "hora": "2130",
+      "archivo": "img/dia33_2130.png",
+      "texto": "Hoy sí, a la cama a tiempo. 🌙 ¿A qué hora te acuestas hoy?\n\n#LoPenséEnLaDucha #Reflexiones #Dormir #HumorColombiano",
+      "alt": "Imagen con el texto: Dormir es el único pendiente que se cumple con los ojos cerrados. Y aun así lo dejamos para el final.",
+      "programada": null
+    },
+    {
+      "dia": 34,
+      "hora": "0700",
+      "archivo": "img/dia34_0700.png",
+      "texto": "Con mantequilla sabe a domingo. ☀️ ¿Con qué acompañas tu arepa?\n\n#LoPenséEnLaDucha #BuenosDias #Desayuno #HumorColombiano",
+      "alt": "Imagen con el texto: Desayuna sentado, aunque sea hoy. La arepa sabe mejor sin afán.",
+      "programada": null
+    },
+    {
+      "dia": 34,
+      "hora": "1230",
+      "archivo": "img/dia34_1230.png",
+      "texto": "Lo apretamos todos, admítelo. 🛗 ¿Cuántas veces lo aprietas tú?\n\n#LoPenséEnLaDucha #Ascensor #Manías #HumorColombiano",
+      "alt": "Imagen con el texto: Presionaste el botón del ascensor otra vez. Como si así llegara más rápido.",
+      "programada": null
+    },
+    {
+      "dia": 34,
+      "hora": "1830",
+      "archivo": "img/dia34_1830.png",
+      "texto": "Nadie fue, pero el termo está vacío. ☕ ¿Quién hace el tinto en tu trabajo?\n\n#LoPenséEnLaDucha #VidaDeOficina #Tinto #HumorColombiano",
+      "alt": "Imagen con el texto: El tinto de la oficina se acabó. Y quien lo terminó no sabe nada.",
+      "programada": null
+    },
+    {
+      "dia": 34,
+      "hora": "2130",
+      "archivo": "img/dia34_2130.png",
+      "texto": "Un “¿cómo estás?” de verdad vale oro. 💬 ¿A quién se lo preguntas hoy?\n\n#LoPenséEnLaDucha #Reflexiones #Empatía #HumorColombiano",
+      "alt": "Imagen con el texto: La gente amable también se cansa. Pregúntale cómo está, y escucha la respuesta.",
+      "programada": null
+    },
+    {
+      "dia": 35,
+      "hora": "0700",
+      "archivo": "img/dia35_0700.png",
+      "texto": "Una línea basta para empezar. 📓 ¿Qué cosa buena pasó ayer?\n\n#LoPenséEnLaDucha #BuenosDias #Gratitud #HumorColombiano",
+      "alt": "Imagen con el texto: Anota una cosa buena de ayer. Una sola. El cuaderno no pide más.",
+      "programada": null
+    },
+    {
+      "dia": 35,
+      "hora": "1230",
+      "archivo": "img/dia35_1230.png",
+      "texto": "Ese punto dura cinco minutos. 🥑 ¿Cuál es tu truco para que madure?\n\n#LoPenséEnLaDucha #Aguacate #CosasDeCasa #HumorColombiano",
+      "alt": "Imagen con el texto: El aguacate estaba duro ayer. Hoy ya pasó de punto. El término medio no existe.",
+      "programada": null
+    },
+    {
+      "dia": 35,
+      "hora": "1830",
+      "archivo": "img/dia35_1830.png",
+      "texto": "Todo es urgente, según el papelito. 📝 ¿Cuántas notas tienes pegadas?\n\n#LoPenséEnLaDucha #VidaDeOficina #Pendientes #HumorColombiano",
+      "alt": "Imagen con el texto: Tu escritorio tiene diez notas adhesivas. Ninguna dice cuál va primero.",
+      "programada": null
+    },
+    {
+      "dia": 35,
+      "hora": "2130",
+      "archivo": "img/dia35_2130.png",
+      "texto": "Brillar sin comparar, qué descanso. ✨ ¿Desde dónde brillas tú?\n\n#LoPenséEnLaDucha #Reflexiones #Calma #HumorColombiano",
+      "alt": "Imagen con el texto: Las estrellas no compiten entre sí. Cada una brilla desde donde está.",
+      "programada": null
+    },
+    {
+      "dia": 36,
+      "hora": "0700",
+      "archivo": "img/dia36_0700.png",
+      "texto": "Cuesta poco y rinde mucho. 👋 ¿A quién le escribes hoy?\n\n#LoPenséEnLaDucha #BuenosDias #Amabilidad #HumorColombiano",
+      "alt": "Imagen con el texto: Saluda a alguien de corazón. Un hola sincero le cambia el día a dos.",
+      "programada": null
+    },
+    {
+      "dia": 36,
+      "hora": "1230",
+      "archivo": "img/dia36_1230.png",
+      "texto": "Rapidito, pero con novela incluida. 🎙️ ¿Cuál fue el audio más largo que recibiste?\n\n#LoPenséEnLaDucha #Audios #MensajeDeVoz #HumorColombiano",
+      "alt": "Imagen con el texto: Te mandaron un audio de cuatro minutos. Empezaba con: “Te resumo rapidito”.",
+      "programada": null
+    },
+    {
+      "dia": 36,
+      "hora": "1830",
+      "archivo": "img/dia36_1830.png",
+      "texto": "Lo compartieron, pero a medias. 🔒 ¿Cuánto tardaste en conseguir un acceso?\n\n#LoPenséEnLaDucha #VidaDeOficina #Documentos #HumorColombiano",
+      "alt": "Imagen con el texto: Te mandaron el enlace del documento. Y ahora pide permiso para abrirse.",
+      "programada": null
+    },
+    {
+      "dia": 36,
+      "hora": "2130",
+      "archivo": "img/dia36_2130.png",
+      "texto": "El globo sube más liviano. 🎈 ¿Qué vas a soltar esta noche?\n\n#LoPenséEnLaDucha #Reflexiones #Soltar #HumorColombiano",
+      "alt": "Imagen con el texto: Soltar no es rendirse. Es dejar de cargar lo que ya no sirve.",
+      "programada": null
+    },
+    {
+      "dia": 37,
+      "hora": "0700",
+      "archivo": "img/dia37_0700.png",
+      "texto": "Uno, dos, tres y a la calle. 🚪 ¿Cómo arrancas tu mañana?\n\n#LoPenséEnLaDucha #BuenosDias #Respira #HumorColombiano",
+      "alt": "Imagen con el texto: Tres respiraciones antes de salir. El afán puede esperar en la puerta.",
+      "programada": null
+    },
+    {
+      "dia": 37,
+      "hora": "1230",
+      "archivo": "img/dia37_1230.png",
+      "texto": "El vaso nunca gana. 🐱 ¿Qué travesura hace tu mascota?\n\n#LoPenséEnLaDucha #Gatos #Mascotas #HumorColombiano",
+      "alt": "Imagen con el texto: El gato te mira fijo y empuja el vaso. Es un experimento. Tú eres el resultado.",
+      "programada": null
+    },
+    {
+      "dia": 37,
+      "hora": "1830",
+      "archivo": "img/dia37_1830.png",
+      "texto": "Entre reunión y reunión, ni un respiro. 📅 ¿A qué hora trabajas de verdad?\n\n#LoPenséEnLaDucha #VidaDeOficina #Reuniones #HumorColombiano",
+      "alt": "Imagen con el texto: Tu calendario está lleno de reuniones. El trabajo de verdad empieza a las seis.",
+      "programada": null
+    },
+    {
+      "dia": 37,
+      "hora": "2130",
+      "archivo": "img/dia37_2130.png",
+      "texto": "Retroceder a veces es prepararse. 🤸 ¿Qué impulso estás tomando?\n\n#LoPenséEnLaDucha #Reflexiones #Impulso #HumorColombiano",
+      "alt": "Imagen con el texto: Un paso atrás también es tomar impulso. Hasta el que salta se devuelve primero.",
+      "programada": null
+    },
+    {
+      "dia": 38,
+      "hora": "0700",
+      "archivo": "img/dia38_0700.png",
+      "texto": "Una canción y ya va otro ánimo. 🎶 ¿Cuál pones hoy para arrancar?\n\n#LoPenséEnLaDucha #BuenosDias #Música #HumorColombiano",
+      "alt": "Imagen con el texto: Pon una canción que te guste. El día cambia de ritmo.",
+      "programada": null
+    },
+    {
+      "dia": 38,
+      "hora": "1230",
+      "archivo": "img/dia38_1230.png",
+      "texto": "Estaban más cerca que tu paciencia. 👓 ¿Qué cosa buscaste y la tenías encima?\n\n#LoPenséEnLaDucha #CosasDeCasa #Distraídos #HumorColombiano",
+      "alt": "Imagen con el texto: Buscaste las gafas por toda la casa. Las tenías en la cabeza.",
+      "programada": null
+    },
+    {
+      "dia": 38,
+      "hora": "1830",
+      "archivo": "img/dia38_1830.png",
+      "texto": "La señal se esconde justo ahí. 📶 ¿Cuál es el rincón donde sí hay señal?\n\n#LoPenséEnLaDucha #Teletrabajo #Wifi #HumorColombiano",
+      "alt": "Imagen con el texto: El wifi llega a toda la casa. Menos a donde pusiste el computador.",
+      "programada": null
+    },
+    {
+      "dia": 38,
+      "hora": "2130",
+      "archivo": "img/dia38_2130.png",
+      "texto": "Las rodillas recuerdan más que el cerebro. 🚲 ¿Qué aprendiste a los golpes?\n\n#LoPenséEnLaDucha #Reflexiones #Aprender #HumorColombiano",
+      "alt": "Imagen con el texto: Nadie aprendió a montar bicicleta sin caerse. Con todo lo demás pasa igual.",
       "programada": null
     }
   ]
